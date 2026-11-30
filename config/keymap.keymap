@@ -38,9 +38,9 @@
         };
 
         // レイヤー2
-        combo_l3_2 {
+        combo_l2_2 {
              key-positions = <57 60>;
-                bindings = <&sl 3>;
+                bindings = <&sl 2>;
                 layers = <0>;
                 timeout-ms = <50>;
         };
