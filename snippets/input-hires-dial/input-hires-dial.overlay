@@ -18,6 +18,7 @@
         compatible = "zmk,kscan-composite";
         rows = <6>;
         columns = <7>;
+        wakeup-source;
 
         matrix {
             kscan = <&kscan0>;
