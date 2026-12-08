@@ -67,7 +67,7 @@
         };
 
         // .
-        combo_coln {
+        combo_dot {
              key-positions = <48 49>;
                 bindings = <&kp JP_DOT>;
                 layers = <3 4>;
