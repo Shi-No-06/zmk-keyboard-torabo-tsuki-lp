@@ -58,6 +58,22 @@
                 timeout-ms = <50>;
         };
 
+        // :
+        combo_coln {
+             key-positions = <34 35>;
+                bindings = <&kp JP_COLN>;
+                layers = <3 4>;
+                timeout-ms = <50>;
+        };
+
+        // .
+        combo_coln {
+             key-positions = <48 49>;
+                bindings = <&kp JP_DOT>;
+                layers = <3 4>;
+                timeout-ms = <50>;
+        };    
+
         // mac
         // レイヤー3
         combo_l3_mac {
