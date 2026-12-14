@@ -80,6 +80,7 @@
         power-gpios = <&gpio0 8 (GPIO_ACTIVE_HIGH | NRF_GPIO_DRIVE_H0H1)>;
         sleep1-enable;
         sleep2-enable;
+        invert;
     };
 };
 

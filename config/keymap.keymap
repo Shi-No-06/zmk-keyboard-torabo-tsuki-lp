@@ -283,12 +283,24 @@
 };
 
 #if defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
+// mac 垂直スクロール
 &{/keymap/layer_0} {
     sensor-bindings = <&hires_dial_scroll 16 1>;
 };
 
+// mac 水平スクロール
+&{/keymap/layer_3} {
+    sensor-bindings = <&hires_dial_hscroll 16 1>;
+};
+
+// win 垂直スクロール
 &{/keymap/layer_1} {
     sensor-bindings = <&hires_dial_scroll 10 1>;
+};
+
+// win 水平スクロール
+&{/keymap/layer_4} {
+    sensor-bindings = <&hires_dial_hscroll 16 1>;
 };
 
 #endif
