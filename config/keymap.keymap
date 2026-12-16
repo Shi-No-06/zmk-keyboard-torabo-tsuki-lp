@@ -26,7 +26,7 @@
         */
 
         // 共通
-        // レイヤー2
+        // レイヤー2 記号
         combo_l2 {
              key-positions = <34 35>;
                 bindings = <&sl 2>;
@@ -75,7 +75,7 @@
         };    
 
         // mac
-        // レイヤー3
+        // レイヤー3 数字、アロー
         combo_l3_mac {
              key-positions = <26 27>;
                 bindings = <&sl 3>;
@@ -83,27 +83,35 @@
                 timeout-ms = <50>;
         };
 
-        // レイヤー3
-        combo_l3_2_mac {
+        // レイヤー8 アロー
+        combo_l8_mac {
              key-positions = <57 60>;
-                bindings = <&sl 3>;
+                bindings = <&sl 8>;
+                layers = <0>;
+                timeout-ms = <50>;
+        };
+
+        // alt gui
+        combo_l8_mac {
+             key-positions = <58 59>;
+                bindings = <&kp LA(LGUI)>;
                 layers = <0>;
                 timeout-ms = <50>;
         };
 
         // win
-        // レイヤー4
-        combo_l4_mac {
+        // レイヤー4 数字、アロー
+        combo_l4_win {
              key-positions = <26 27>;
                 bindings = <&sl 4>;
                 layers = <1>;
                 timeout-ms = <50>;
         };
 
-        // レイヤー4
-        combo_l4_2_mac {
+        // レイヤー9 アロー
+        combo_l9_win {
              key-positions = <57 60>;
-                bindings = <&sl 4>;
+                bindings = <&sl 9>;
                 layers = <1>;
                 timeout-ms = <50>;
         };
@@ -182,8 +190,8 @@
             bindings = <
 &none   &none        &none         &none         &none          &none                                &none          &none   &none   &none   &none        &none
 &none   &none        &kp LC(LEFT)  &kp UP_ARROW  &kp LC(RIGHT)  &none                                &kp JP_PERC    &kp N7  &kp N8  &kp N9  &kp JP_EQL   &none
-&none   &kp LSHIFT   &kp LEFT      &kp DOWN      &kp RIGHT      &kp JP_COLN  &none          &none    &kp JP_PLUS    &kp N4  &kp N5  &kp N6  &kp JP_MINS  &none
-&none   &kp LGUI     &none         &none         &kp BSPC       &kp JP_DOT   &trans         &trans   &kp JP_ASTR    &kp N1  &kp N2  &kp N3  &kp JP_SLSH  &none
+&none   &kp LGUI     &kp LEFT      &kp DOWN      &kp RIGHT      &kp JP_COLN  &none          &none    &kp JP_PLUS    &kp N4  &kp N5  &kp N6  &kp JP_MINS  &none
+&none   &kp LSHIFT   &none         &none         &kp BSPC       &kp JP_DOT   &trans         &trans   &kp JP_ASTR    &kp N1  &kp N2  &kp N3  &kp JP_SLSH  &none
 &none   &trans       &trans        &trans        &trans         &trans       &trans         &trans   &mt LSHIFT N0  &none        &none        &trans       &trans        &none
 #if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
 &msc SCRL_UP &msc SCRL_DOWN &msc SCRL_LEFT &msc SCRL_RIGHT &mkp MCLK
@@ -199,8 +207,8 @@
             bindings = <
 &none   &none        &none     &none         &none      &none                                &none          &none   &none   &none   &none        &none
 &none   &none        &kp HOME  &kp UP_ARROW  &kp END    &none                                &kp JP_PERC    &kp N7  &kp N8  &kp N9  &kp JP_EQL   &none
-&none   &kp LSHIFT   &kp LEFT  &kp DOWN      &kp RIGHT  &kp JP_COLN  &none          &none    &kp JP_PLUS    &kp N4  &kp N5  &kp N6  &kp JP_MINS  &none
-&none   &none        &none     &none         &kp BSPC   &kp JP_DOT   &trans         &trans   &kp JP_ASTR    &kp N1  &kp N2  &kp N3  &kp JP_SLSH  &none
+&none   &kp LGUI     &kp LEFT  &kp DOWN      &kp RIGHT  &kp JP_COLN  &none          &none    &kp JP_PLUS    &kp N4  &kp N5  &kp N6  &kp JP_MINS  &none
+&none   &kp LSHIFT   &none     &none         &kp BSPC   &kp JP_DOT   &trans         &trans   &kp JP_ASTR    &kp N1  &kp N2  &kp N3  &kp JP_SLSH  &none
 &none   &trans       &trans    &trans        &trans     &trans       &trans         &trans   &mt LSHIFT N0  &none        &none        &trans       &trans        &none
 #if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
 &msc SCRL_UP &msc SCRL_DOWN &msc SCRL_LEFT &msc SCRL_RIGHT &mkp MCLK
@@ -261,6 +269,40 @@
 #endif
             >;
         };
+
+        // アロー mac
+        layer_8 {
+            bindings = <
+&none   &none        &none         &none         &none            &none                            &none  &none             &none             &none                &none       &none
+&none   &none        &kp LC(LEFT)  &kp UP_ARROW  &kp LC(RIGHT)    &none                            &none  &kp LS(LC(LEFT))  &kp LS(UP_ARROW)  &kp LS(LC(RIGHT))    &none       &none
+&none   &kp LGUI     &kp LEFT      &kp DOWN      &kp RIGHT        &none    &none          &none    &none  &kp LS(LEFT)      &kp LS(DOWN)      &kp LS(RIGHT)        &none       &none
+&none   &kp LC(Z)    &kp LC(X)     &kp LC(C)     &kp LC(V)        &none    &trans         &trans   &none  &none             &none             &none                &none       &none
+&none   &trans       &trans        &trans        &trans           &trans   &trans         &trans   &none  &none             &none             &none                &none       &none
+#if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
+&msc SCRL_UP &msc SCRL_DOWN &msc SCRL_LEFT &msc SCRL_RIGHT &mkp MCLK
+#elif defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
+// &kp C_MUTE
+&none
+#endif
+            >;
+        };
+
+        // アロー windows
+        layer_9 {
+            bindings = <
+&none   &none        &none      &none         &none      &none                            &none  &none         &none             &none          &none       &none
+&none   &none        &kp HOME   &kp UP_ARROW  &kp END    &none                            &none  &kp LS(HOME)  &kp LS(UP_ARROW)  &kp LS(END)    &none       &none
+&none   &kp LGUI     &kp LEFT   &kp DOWN      &kp RIGHT  &none    &none          &none    &none  &kp LS(LEFT)  &kp LS(DOWN)      &kp LS(RIGHT)  &none       &none
+&none   &kp LC(Z)    &kp LC(X)  &kp LC(C)     &kp LC(V)  &none    &trans         &trans   &none  &none         &none             &none          &none       &none
+&none   &trans       &trans     &trans        &trans     &trans   &trans         &trans   &none  &none         &none             &none          &none      &none
+#if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
+&msc SCRL_UP &msc SCRL_DOWN &msc SCRL_LEFT &msc SCRL_RIGHT &mkp MCLK
+#elif defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
+// &kp C_MUTE
+&none
+#endif
+            >;
+        };  
 
 /*
         layer_teplate {
