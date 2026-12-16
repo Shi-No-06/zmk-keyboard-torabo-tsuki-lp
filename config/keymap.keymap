@@ -92,7 +92,7 @@
         };
 
         // alt gui
-        combo_l8_mac {
+        combo_alt_gui_mac {
              key-positions = <58 59>;
                 bindings = <&kp LA(LGUI)>;
                 layers = <0>;
